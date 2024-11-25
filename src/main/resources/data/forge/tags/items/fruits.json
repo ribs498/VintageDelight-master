@@ -1,7 +1,6 @@
 {
-	"replace": false,
-	"values": [
-		"#forge:fruits/gearo_berry"
-
-	]
+  "replace": false,
+  "values": [
+    "#forge:fruits/gearo_berry"
+  ]
 }
